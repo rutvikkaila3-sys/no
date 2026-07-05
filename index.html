@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wedding Invitation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link
+href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+
+<div class="loader-heart">❤</div>
+
+<h2>Loading Invitation...</h2>
+
+</div>
+
+<!-- Floating Flowers -->
+
+<div class="flowers"></div>
+
+<!-- Background Music -->
+
+<audio id="music" loop>
+
+<source src="music/wedding.mp3" type="audio/mp3">
+
+</audio>
+
+<button id="musicBtn">
+
+🔊
+
+</button>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content" data-aos="zoom-in">
+
+<h3>Wedding Invitation</h3>
+
+<h1>Riya ❤️ Aarav</h1>
+
+<p>Together with our families</p>
+
+<h2>We invite you to celebrate our Wedding</h2>
+
+<div class="date-box">
+
+<div>15</div>
+
+<div>FEB</div>
+
+<div>2027</div>
+
+</div>
+
+<a href="#countdown" class="btn">
+
+Open Invitation
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Countdown -->
+
+<section id="countdown">
+
+<h2 data-aos="fade-up">
+
+Countdown
+
+</h2>
+
+<div class="timer">
+
+<div>
+
+<span id="days">00</span>
+
+<p>Days</p>
+
+</div>
+
+<div>
+
+<span id="hours">00</span>
+
+<p>Hours</p>
+
+</div>
+
+<div>
+
+<span id="minutes">00</span>
+
+<p>Minutes</p>
+
+</div>
+
+<div>
+
+<span id="seconds">00</span>
+
+<p>Seconds</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Couple -->
+
+<section class="couple">
+
+<div class="card" data-aos="fade-right">
+
+<img src="images/bride.jpg">
+
+<h2>Bride</h2>
+
+<p>Riya Sharma</p>
+
+</div>
+
+<div class="heart">
+
+❤
+
+</div>
+
+<div class="card" data-aos="fade-left">
+
+<img src="images/groom.jpg">
+
+<h2>Groom</h2>
+
+<p>Aarav Patel</p>
+
+</div>
+
+</section>
+
+<!-- Story -->
+
+<section class="story">
+
+<h2>Our Story</h2>
+
+<div class="timeline">
+
+<div class="event">
+
+<h3>First Meet</h3>
+
+<p>2019</p>
+
+</div>
+
+<div class="event">
+
+<h3>Proposal</h3>
+
+<p>2024</p>
+
+</div>
+
+<div class="event">
+
+<h3>Engagement</h3>
+
+<p>2026</p>
+
+</div>
+
+<div class="event">
+
+<h3>Wedding</h3>
+
+<p>2027</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Wedding Schedule -->
+
+<section class="schedule">
+
+<h2>Wedding Schedule</h2>
+
+<div class="schedule-card">
+
+<h3>Haldi</h3>
+
+<p>10:00 AM</p>
+
+</div>
+
+<div class="schedule-card">
+
+<h3>Mehendi</h3>
+
+<p>3:00 PM</p>
+
+</div>
+
+<div class="schedule-card">
+
+<h3>Wedding</h3>
+
+<p>7:30 PM</p>
+
+</div>
+
+<div class="schedule-card">
+
+<h3>Dinner</h3>
+
+<p>9:00 PM</p>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section class="gallery">
+
+<h2>Gallery</h2>
+
+<div class="grid">
+
+<img src="images/gallery1.jpg">
+
+<img src="images/gallery2.jpg">
+
+<img src="images/gallery3.jpg">
+
+<img src="images/gallery4.jpg">
+
+</div>
+
+</section>
+
+<!-- Tic Tac Toe -->
+
+<section class="game">
+
+<h2>Wedding Game</h2>
+
+<div class="game-date">
+
+<div>15</div>
+
+<div>02</div>
+
+<div>2027</div>
+
+</div>
+
+<div id="board">
+
+<button></button>
+<button></button>
+<button></button>
+
+<button></button>
+<button></button>
+<button></button>
+
+<button></button>
+<button></button>
+<button></button>
+
+</div>
+
+<div id="winner">
+
+❤️ Forever ❤️
+
+</div>
+
+</section>
+
+<!-- Venue -->
+
+<section class="venue">
+
+<h2>Venue</h2>
+
+<p>
+
+Royal Palace,
+
+Ahmedabad
+
+</p>
+
+<a href="#">
+
+View on Google Maps
+
+</a>
+
+</section>
+
+<!-- RSVP -->
+
+<section class="rsvp">
+
+<h2>
+
+Will you join us?
+
+</h2>
+
+<a href="#">
+
+RSVP on WhatsApp
+
+</a>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h2>
+
+Thank You
+
+</h2>
+
+<p>
+
+We can't wait to celebrate with you ❤️
+
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
